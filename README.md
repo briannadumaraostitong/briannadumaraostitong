@@ -1,16 +1,21 @@
-## Hi there 👋
+# Hi, I'm Brianna 👋
 
-<!--
-**briannadumaraostitong/briannadumaraostitong** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+I'm a Computer Science student at **De La Salle Lipa** who builds and tests web apps and AI tools. I'm currently looking for an **OJT / internship in 2027**.
 
-Here are some ideas to get you started:
+## 🛠️ Projects
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+- **[BunPlot](https://bun-plot.vercel.app)**: a novel-planning web app I built and launched on my own. Writers can map out timelines, outlines, family trees and storyboards, and export them as PDF or Word.
+  `Next.js` `TypeScript` `Supabase` `Tailwind CSS` `Vercel`
+- **Lasallia**: our capstone project, a smart library system for the DLSL Learning Resource Center with ID-tap borrowing, reservations and an AI assistant. I worked on cataloging, report exports and testing before release.
+  `Next.js` `FastAPI` `Supabase` `pgvector` `OpenAI`
+
+## 💻 Tech I use
+
+**Languages:** Python, SQL, TypeScript, JavaScript, C++
+**Frontend:** Next.js, React, Tailwind CSS
+**Backend & data:** FastAPI, PostgreSQL, Supabase, REST APIs
+**Tools:** Git, Docker, pytest, Vercel
+
+## 📫 Contact
+
+[LinkedIn](https://www.linkedin.com/in/brianna-titong-1a246a389/) · briannadumaraostitong@gmail.com
